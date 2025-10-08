@@ -1,0 +1,204 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Bodyshape</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Sen:wght@400..800&display=swap" rel="stylesheet">
+    <script src="https://kit.fontawesome.com/425eec0dc6.js" crossorigin="anonymous"></script>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <style>
+        body {
+            font-family: "Sen", sans-serif;
+        }
+    </style>
+</head>
+<body class="bg-black text-white">
+
+<!-- Header -->
+<header class="fixed top-0 w-full z-50 bg-black bg-opacity-80">
+    <nav class="flex bg-black justify-between items-center px-4 md:px-12 lg:px-20 py-4">
+        <div class="flex  items-center gap-2">
+            <img src="./image/logo_left.png" alt="Logo Left" class="h-10">
+            <div>
+                <h2 class="text-[#FF921B] text-xl font-bold">Bodyshape</h2>
+                <h3 class="text-[#F66844] text-xs">Unleash your inner athlete</h3>
+            </div>
+            <img src="./image/logo_right.png" alt="Logo Right" class="h-10">
+        </div>
+        <div class="hidden lg:flex gap-8 items-center">
+            <ul class="flex gap-8 text-lg">
+                <li><a href="#" class="hover:text-gray-300">Home</a></li>
+                <li><a href="#" class="hover:text-gray-300">Service</a></li>
+                <li><a href="#" class="hover:text-gray-300">About</a></li>
+                <li><a href="#" class="hover:text-gray-300">Contact</a></li>
+            </ul>
+            <button class="bg-gradient-to-r from-[#F66844] to-[#FF921B] px-4 py-2 font-bold rounded">Join Us</button>
+        </div>
+    </nav>
+</header>
+
+<!-- Banner Section -->
+<section class="bg-[url('image/banner.png')] bg-cover bg-center opacity-50 md:pt-40 lg:pt-48">
+    <div class="max-w-7xl mx-auto px-4 md:px-12 lg:px-20">
+        <div class="bg-black bg-opacity-60 p-6 md:p-12 lg:w-2/3">
+            <h1 class="text-3xl md:text-5xl lg:text-6xl font-bold">Transform Your Body</h1>
+            <p class="mt-4 text-sm md:text-base lg:text-lg">
+                We are dedicated to helping you transform your body and mind through the power of fitness.
+            </p>
+            <div class="flex flex-col sm:flex-row gap-4 mt-6">
+                <button class="bg-gradient-to-r from-[#F66844] to-[#FF921B] px-6 py-3 rounded-md text-white font-bold">Get Started</button>
+                <button class="flex items-center gap-2 px-6 py-3 border border-[#F66844] rounded-md text-white">
+                    <i class="fa-regular fa-circle-play"></i> Watch Reviews
+                </button>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- Card Section -->
+<section class="mt-20 max-w-7xl mx-auto px-4 md:px-12 lg:px-20 bg-[url('image/banner2.png')] bg-cover bg-center">
+    <h2 class="text-3xl md:text-4xl font-bold pb-6">Fitness Plans & <span class="text-[#FF921B]">Nutritions</span></h2>
+    <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+        <!-- Card 1 -->
+        <div class="bg-gray-800 p-6 rounded-lg flex flex-col items-center text-center">
+            <img src="./image/wightl loss.png" alt="" class="h-24 mb-4">
+            <h3 class="font-bold text-lg mb-2">Weight Loss</h3>
+            <p class="text-sm mb-4">Weight loss can have causes that aren't due to underlying disease. Examples include dieting, exercise, malnutrition or lack of access to food.</p>
+            <div class="w-full h-1 bg-[#FF921B] mb-4"></div>
+            <img src="./image/27d1f26a5de92166ad6ac65cad11104741ad08eb.png" alt="" class="h-24 mb-4">
+            <h3 class="font-bold text-lg mb-2">Body Building</h3>
+            <p class="text-sm">Bodybuilding is the use of progressive resistance exercise to control and develop one's muscles by muscle hypertrophy for aesthetic purposes.</p>
+        </div>
+
+        <!-- Card 2 -->
+        <div class="bg-gray-800 p-6 rounded-lg flex flex-col items-center text-center">
+            <img src="./image/wightl loss.png" alt="" class="h-24 mb-4">
+            <h3 class="font-bold text-lg mb-2">Weight Loss</h3>
+            <p class="text-sm mb-4">Weight loss can have causes that aren't due to underlying disease. Examples include dieting, exercise, malnutrition or lack of access to food.</p>
+            <div class="w-full h-1 bg-[#FF921B] mb-4"></div>
+            <img src="./image/27d1f26a5de92166ad6ac65cad11104741ad08eb.png" alt="" class="h-24 mb-4">
+            <h3 class="font-bold text-lg mb-2">Body Building</h3>
+            <p class="text-sm">Bodybuilding is the use of progressive resistance exercise to control and develop one's muscles by muscle hypertrophy for aesthetic purposes.</p>
+        </div>
+
+        <!-- Card 3 -->
+        <div class="bg-gray-800 p-6 rounded-lg flex flex-col items-center text-center">
+            <img src="./image/wightl loss.png" alt="" class="h-24 mb-4">
+            <h3 class="font-bold text-lg mb-2">Weight Loss</h3>
+            <p class="text-sm mb-4">Weight loss can have causes that aren't due to underlying disease. Examples include dieting, exercise, malnutrition or lack of access to food.</p>
+            <div class="w-full h-1 bg-[#FF921B] mb-4"></div>
+            <img src="./image/27d1f26a5de92166ad6ac65cad11104741ad08eb.png" alt="" class="h-24 mb-4">
+            <h3 class="font-bold text-lg mb-2">Body Building</h3>
+            <p class="text-sm">Bodybuilding is the use of progressive resistance exercise to control and develop one's muscles by muscle hypertrophy for aesthetic purposes.</p>
+        </div>
+    </div>
+</section>
+
+<!-- Subscribe Plans Section -->
+<section class="mt-20 max-w-7xl mx-auto px-4 md:px-12 lg:px-20">
+    <h2 class="text-3xl md:text-4xl font-bold mb-8">Subscribe To <span class="text-[#FF921B]">Plans</span></h2>
+    <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+        <div class="bg-gray-800 p-6 rounded-lg text-center">
+            <h3 class="text-2xl font-bold mb-2">Fit</h3>
+            <p class="mb-2">Plan Exp. 16/11/2420</p>
+            <p class="text-3xl font-bold mb-2">#1200 / Month</p>
+            <p class="mb-4">Streaming</p>
+            <button class="border border-[#FF921B] px-6 py-2 rounded-md">Select Plan</button>
+        </div>
+        <div class="bg-gray-800 p-6 rounded-lg text-center">
+            <h3 class="text-2xl font-bold mb-2">Fit</h3>
+            <p class="mb-2">Plan Exp. 16/11/2420</p>
+            <p class="text-3xl font-bold mb-2">#1200 / Month</p>
+            <p class="mb-4">Streaming</p>
+            <button class="border border-[#FF921B] px-6 py-2 rounded-md">Select Plan</button>
+        </div>
+        <div class="bg-gray-800 p-6 rounded-lg text-center">
+            <h3 class="text-2xl font-bold mb-2">Fit</h3>
+            <p class="mb-2">Plan Exp. 16/11/2420</p>
+            <p class="text-3xl font-bold mb-2">#1200 / Month</p>
+            <p class="mb-4">Streaming</p>
+            <button class="border border-[#FF921B] px-6 py-2 rounded-md">Select Plan</button>
+        </div>
+    </div>
+</section>
+
+<!-- Trainers Section -->
+<section class="mt-20 max-w-7xl mx-auto px-4 md:px-12 lg:px-20">
+    <h2 class="text-3xl md:text-4xl font-bold mb-8">Join Our <span class="text-[#FF921B]">Trainers</span></h2>
+    <div class="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 gap-6">
+        <img src="./image/trainer_01.png" alt="Trainer 1" class="rounded-lg w-full">
+        <img src="./image/trainer_02.png" alt="Trainer 2" class="rounded-lg w-full">
+        <img src="./image/trainer_03.png" alt="Trainer 3" class="rounded-lg w-full">
+    </div>
+</section>
+
+<!-- Why Join Section -->
+<section class="mt-20 max-w-7xl mx-auto px-4 md:px-12 lg:px-20">
+    <h2 class="text-3xl md:text-4xl font-bold mb-8">Why Join With <span class="text-[#FF921B]">Us?</span></h2>
+    <div class="grid grid-cols-1 lg:grid-cols-2 gap-8 items-center">
+        <div class="space-y-6">
+            <div class="bg-gray-800 p-6 rounded-lg space-y-4">
+                <ul class="space-y-2 text-white">
+                    <li class="flex items-center gap-2"><span class="w-3 h-3 bg-[#FF921B] rounded-full"></span>Best Gym</li>
+                    <li class="flex items-center gap-2"><span class="w-3 h-3 bg-[#FF921B] rounded-full"></span>Expert Coaches</li>
+                    <li class="flex items-center gap-2"><span class="w-3 h-3 bg-[#FF921B] rounded-full"></span>Good Workout Facilities</li>
+                    <li class="flex items-center gap-2"><span class="w-3 h-3 bg-[#FF921B] rounded-full"></span>Consultation With Experts</li>
+                </ul>
+            </div>
+            <button class="bg-gradient-to-r from-[#F66844] to-[#FF921B] text-white px-6 py-3 rounded-md font-bold">See More Benefits</button>
+        </div>
+        <div class="flex flex-col gap-4">
+            <img src="./image/join_us_01.png" alt="" class="w-full rounded-lg">
+            <img src="./image/join_us_02.png" alt="" class="w-full rounded-lg">
+        </div>
+    </div>
+</section>
+
+<!-- Footer -->
+<footer class="bg-gray-900 mt-20">
+    <div class="max-w-7xl mx-auto px-4 md:px-12 lg:px-20 py-12 grid grid-cols-1 md:grid-cols-5 gap-8 text-white">
+        <div>
+            <div class="flex items-center gap-2 mb-4">
+                <img src="./image/logo_left.png" alt="Logo Left" class="h-10">
+                <div>
+                    <h2 class="text-[#FF921B] font-bold text-lg">Bodyshape</h2>
+                    <h3 class="text-[#F66844] text-xs">Unleash your inner athlete</h3>
+                </div>
+                <img src="./image/logo_right.png" alt="Logo Right" class="h-10">
+            </div>
+            <p class="text-lg font-bold">Support Your Need To Achieve Fitness Goals</p>
+        </div>
+        <div>
+            <h3 class="font-bold text-lg mb-2">Company</h3>
+            <p class="text-sm opacity-50">About<br>Careers<br>Blogs</p>
+        </div>
+        <div>
+            <h3 class="font-bold text-lg mb-2">Contact</h3>
+            <p class="text-sm opacity-50">Help/FAQ<br>Press</p>
+        </div>
+        <div>
+            <h3 class="font-bold text-lg mb-2">More</h3>
+            <p class="text-sm opacity-50">Program<br>Plan<br>Method</p>
+        </div>
+        <div>
+            <h3 class="font-bold text-lg mb-2">Popular Tags</h3>
+            <div class="flex flex-wrap gap-2 text-xs">
+                <span class="bg-gray-800 px-3 py-1 rounded">Abs</span>
+                <span class="bg-gray-800 px-3 py-1 rounded">Workout</span>
+                <span class="bg-gray-800 px-3 py-1 rounded">Nutritions</span>
+                <span class="bg-gray-800 px-3 py-1 rounded">Boxing</span>
+                <span class="bg-gray-800 px-3 py-1 rounded">Gym</span>
+                <span class="bg-gray-800 px-3 py-1 rounded">Facilities</span>
+                <span class="bg-gray-800 px-3 py-1 rounded">Plans</span>
+                <span class="bg-gray-800 px-3 py-1 rounded">Trainers</span>
+            </div>
+        </div>
+    </div>
+    <div class="bg-[#FF921B] text-center py-4 text-white">© 2023 All Rights Reserved</div>
+</footer>
+
+</body>
+</html>
